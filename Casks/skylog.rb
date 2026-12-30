@@ -1,6 +1,6 @@
 cask "skylog" do
-  version "0.1.0"
-  sha256 "e5791b892c35e3d784c000854f885d54797dde603f15e99c0f871439d0c11866"
+  version "0.2.0"
+  sha256 "89ec86690ea94c34c21ab7e0f5f8da381274009284ad4d1bf211954ec481b6be"
 
   url "https://github.com/skyaktech/skylog/releases/download/v#{version}/Skylog-#{version}.zip"
   name "Skylog"
