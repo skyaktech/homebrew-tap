@@ -1,6 +1,6 @@
 cask "skyed" do
-  version "1.0.0"
-  sha256 "b190a6902e633c3243492770c33208d7f6446c1f79ddb1184b69fb7452439722"
+  version "1.1.0"
+  sha256 "4c29378b467a828331966beb1343c76c95fee330c04e50ab9e349f08b6dfdda3"
 
   url "https://github.com/skyaktech/skyed/releases/download/v#{version}/Skyed-#{version}.zip"
   name "Skyed"
